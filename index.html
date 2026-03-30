@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Voice | Your Personalized AI Phone Agent</title>
+    <meta name="description" content="Create a custom AI phone agent that speaks for you. Be My Voice builds personalized phone agents for individuals and businesses through a simple interview process.">
+    <meta name="keywords" content="AI phone agent, virtual assistant, personalized phone agent, business phone AI, voice AI">
+    <meta property="og:title" content="Be My Voice | Your Personalized AI Phone Agent">
+    <meta property="og:description" content="Create a custom AI phone agent tailored to your voice, personality, and business needs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bemyvoice.ai">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">
+                    <img src="images/BeMyVoice-Logo-Trans.png" alt="Be My Voice logo" class="logo-img">
+                </div>
+                <span class="logo-text">Be My Voice</span>
+            </a>
+            <div class="nav-links">
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#use-cases" class="nav-link">Use Cases</a>
+                <a href="#get-started" class="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#how-it-works" class="mobile-link">How It Works</a>
+        <a href="#features" class="mobile-link">Features</a>
+        <a href="#use-cases" class="mobile-link">Use Cases</a>
+        <a href="#get-started" class="mobile-link cta">Get Started</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>AI-Powered Phone Agents</span>
+                </div>
+                <h1 class="hero-title">
+                    Your Voice.<br>
+                    <span class="gradient-text">Your Agent.</span><br>
+                    Your Rules.
+                </h1>
+                <p class="hero-subtitle">
+                    Create a personalized AI phone agent that handles calls exactly 
+                    the way you would. Built from a simple conversation about you and your needs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#get-started" class="btn btn-primary" id="hero-cta-primary">
+                        <span>Build My Agent</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary" id="hero-cta-secondary">
+                        <span>See How It Works</span>
+                    </a>
+                </div>
+
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="call-ui">
+                            <div class="caller-avatar">
+                                <div class="avatar-ring"></div>
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                    <circle cx="20" cy="16" r="8" stroke="#6C63FF" stroke-width="2"/>
+                                    <path d="M6 36c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="#6C63FF" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="caller-name">Your AI Agent</div>
+                            <div class="call-status">Building your voice profile...</div>
+                            <div class="voice-wave">
+                                <div class="wave-bar" style="--delay: 0"></div>
+                                <div class="wave-bar" style="--delay: 1"></div>
+                                <div class="wave-bar" style="--delay: 2"></div>
+                                <div class="wave-bar" style="--delay: 3"></div>
+                                <div class="wave-bar" style="--delay: 4"></div>
+                                <div class="wave-bar" style="--delay: 5"></div>
+                                <div class="wave-bar" style="--delay: 6"></div>
+                                <div class="wave-bar" style="--delay: 7"></div>
+                                <div class="wave-bar" style="--delay: 8"></div>
+                            </div>
+                            <div class="call-timer">02:34</div>
+                            <div class="call-actions">
+                                <button class="call-btn mute">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <rect x="7" y="2" width="6" height="10" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M4 9c0 3.314 2.686 6 6 6s6-2.686 6-6" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M10 15v3" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                </button>
+                                <button class="call-btn end-call">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M2 10c0-1.5 3.5-4 8-4s8 2.5 8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                        <path d="M4 10v3l3 1V10M16 10v3l-3 1V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </button>
+                                <button class="call-btn speaker">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                        <path d="M3 8v4h3l4 4V4L6 8H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                                        <path d="M14 7c.6.6 1 1.5 1 2.5S14.6 12 14 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <div class="card-icon">🎯</div>
+                    <div class="card-text">Agent Purpose Set</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">✅</div>
+                    <div class="card-text">Voice Profile Ready</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🚀</div>
+                    <div class="card-text">Agent Deployed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By / Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="social-proof-text">Trusted by forward-thinking businesses and professionals</p>
+            <div class="proof-logos">
+                <div class="proof-item">🏢 Real Estate</div>
+                <div class="proof-item">⚖️ Law Firms</div>
+                <div class="proof-item">🏥 Healthcare</div>
+                <div class="proof-item">🛒 E-Commerce</div>
+                <div class="proof-item">💼 Consulting</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Simple Process</span>
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">From sign-up to a fully deployed AI phone agent in three easy steps</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-step="01">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="6" width="32" height="36" rx="4" stroke="url(#step1-grad)" stroke-width="2"/>
+                            <path d="M16 16h16M16 22h16M16 28h10" stroke="url(#step1-grad)" stroke-width="2" stroke-linecap="round"/>
+                            <defs><linearGradient id="step1-grad" x1="8" y1="6" x2="40" y2="42"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Fill Out the Form</h3>
+                    <p class="step-desc">Tell us your name, contact info, and what kind of phone agent you need — personal, business, or anything in between.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M8 20h24m0 0l-8-8m8 8l-8 8" stroke="#6C63FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step-card" data-step="02">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="20" r="12" stroke="url(#step2-grad)" stroke-width="2"/>
+                            <rect x="20" y="12" width="8" height="14" rx="4" stroke="url(#step2-grad)" stroke-width="2"/>
+                            <path d="M16 20c0 4.4 3.6 8 8 8s8-3.6 8-8" stroke="url(#step2-grad)" stroke-width="2"/>
+                            <path d="M24 28v6M20 34h8" stroke="url(#step2-grad)" stroke-width="2" stroke-linecap="round"/>
+                            <defs><linearGradient id="step2-grad" x1="12" y1="8" x2="36" y2="40"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Take the Interview Call</h3>
+                    <p class="step-desc">Our AI calls you for a quick, friendly interview. We'll learn your tone, preferences, and exactly how you want calls handled.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M8 20h24m0 0l-8-8m8 8l-8 8" stroke="#6C63FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step-card" data-step="03">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8l4 8 8 1.5-6 5.5 1.5 8L24 27l-7.5 4 1.5-8-6-5.5 8-1.5z" stroke="url(#step3-grad)" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M12 36l4-4M36 36l-4-4M24 38v-4" stroke="url(#step3-grad)" stroke-width="2" stroke-linecap="round"/>
+                            <defs><linearGradient id="step3-grad" x1="6" y1="8" x2="42" y2="42"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Agent Goes Live</h3>
+                    <p class="step-desc">We build your custom AI phone agent from the interview data. It handles calls 24/7, exactly the way you would.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Capabilities</span>
+                <h2 class="section-title">Built Different</h2>
+                <p class="section-subtitle">Your agent isn't generic — it's you, amplified</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" id="feature-personalized">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">🧬</span>
+                    </div>
+                    <h3>Deeply Personalized</h3>
+                    <p>Your agent learns your communication style, industry jargon, and preferred responses through the interview process.</p>
+                </div>
+                <div class="feature-card" id="feature-available">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">🌙</span>
+                    </div>
+                    <h3>Always Available</h3>
+                    <p>Never miss another call. Your AI agent picks up 24/7, 365 days a year — even while you sleep.</p>
+                </div>
+                <div class="feature-card" id="feature-natural">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">🗣️</span>
+                    </div>
+                    <h3>Natural Conversations</h3>
+                    <p>Advanced AI delivers human-like conversations that callers won't distinguish from the real thing.</p>
+                </div>
+                <div class="feature-card" id="feature-integrated">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">🔗</span>
+                    </div>
+                    <h3>Smart Integration</h3>
+                    <p>Connect your agent to calendars, CRMs, and other tools for seamless workflow automation.</p>
+                </div>
+                <div class="feature-card" id="feature-evolving">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">📈</span>
+                    </div>
+                    <h3>Continuously Evolving</h3>
+                    <p>Your agent gets smarter over time, learning from every interaction to improve its responses.</p>
+                </div>
+                <div class="feature-card" id="feature-secure">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-glow"></div>
+                        <span class="feature-icon">🛡️</span>
+                    </div>
+                    <h3>Enterprise Secure</h3>
+                    <p>Bank-level encryption and privacy controls ensure your data and conversations stay protected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="use-cases" id="use-cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Applications</span>
+                <h2 class="section-title">For Every Need</h2>
+                <p class="section-subtitle">Whether personal or professional, your AI agent adapts to your world</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <span class="use-case-emoji">💼</span>
+                        <span class="use-case-tag">Business</span>
+                    </div>
+                    <h3>Small Business Owner</h3>
+                    <p>Handle customer inquiries, schedule appointments, and provide product information while you focus on growing your business.</p>
+                    <ul class="use-case-features">
+                        <li>Answer FAQs automatically</li>
+                        <li>Book appointments</li>
+                        <li>Qualify leads</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <span class="use-case-emoji">🏠</span>
+                        <span class="use-case-tag">Real Estate</span>
+                    </div>
+                    <h3>Real Estate Agent</h3>
+                    <p>Never miss a lead again. Your agent qualifies buyers, schedules showings, and provides property details around the clock.</p>
+                    <ul class="use-case-features">
+                        <li>24/7 lead capture</li>
+                        <li>Schedule viewings</li>
+                        <li>Property information</li>
+                    </ul>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-header">
+                        <span class="use-case-emoji">👤</span>
+                        <span class="use-case-tag">Personal</span>
+                    </div>
+                    <h3>Busy Professional</h3>
+                    <p>Screen calls, take messages, and handle routine phone tasks so you can stay focused on what matters most.</p>
+                    <ul class="use-case-features">
+                        <li>Call screening</li>
+                        <li>Message taking</li>
+                        <li>Task delegation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Form Section -->
+    <section class="get-started" id="get-started">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-info">
+                    <h2 class="form-title">Ready to Build<br><span class="gradient-text">Your Agent?</span></h2>
+                    <p class="form-subtitle">Fill out the form and we'll call you for a quick interview. Your responses will be used to craft a personalized AI phone agent tailored to you.</p>
+                    <div class="form-benefits">
+                        <div class="benefit">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="9" stroke="#6C63FF" stroke-width="1.5"/>
+                                <path d="M6 10l3 3 5-6" stroke="#6C63FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Simple interview process</span>
+                        </div>
+                        <div class="benefit">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="9" stroke="#6C63FF" stroke-width="1.5"/>
+                                <path d="M6 10l3 3 5-6" stroke="#6C63FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>No technical knowledge needed</span>
+                        </div>
+                        <div class="benefit">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="9" stroke="#6C63FF" stroke-width="1.5"/>
+                                <path d="M6 10l3 3 5-6" stroke="#6C63FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Free to get started</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-card">
+                    <form id="lead-form" novalidate>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="full_name" placeholder="John Smith" required autocomplete="name">
+                            <span class="field-error" id="full-name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email">
+                            <span class="field-error" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required autocomplete="tel">
+                            <span class="field-error" id="phone-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="agent-purpose">Agent Purpose</label>
+                            <select id="agent-purpose" name="agent_purpose" required>
+                                <option value="" disabled selected>Select your use case</option>
+                                <option value="business">Business — Handle customer calls</option>
+                                <option value="personal">Personal — Screen & manage calls</option>
+                                <option value="real_estate">Real Estate — Lead capture & scheduling</option>
+                                <option value="healthcare">Healthcare — Patient communications</option>
+                                <option value="legal">Legal — Client intake & scheduling</option>
+                                <option value="ecommerce">E-Commerce — Customer support</option>
+                                <option value="other">Other — I'll explain in the interview</option>
+                            </select>
+                            <span class="field-error" id="agent-purpose-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <span class="btn-text">Get My Agent Started</span>
+                            <span class="btn-loading">
+                                <svg class="spinner" width="20" height="20" viewBox="0 0 20 20">
+                                    <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" fill="none" stroke-dasharray="50" stroke-dashoffset="15"/>
+                                </svg>
+                                <span>Submitting...</span>
+                            </span>
+                        </button>
+                        <p class="form-disclaimer">By submitting, you agree to receive a phone call from our AI interview system. We respect your privacy and will never share your data.</p>
+                    </form>
+                    <!-- Success State -->
+                    <div class="form-success" id="form-success">
+                        <div class="success-icon">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                                <circle cx="32" cy="32" r="30" stroke="url(#success-grad)" stroke-width="2"/>
+                                <path d="M20 32l8 8 16-18" stroke="url(#success-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <defs><linearGradient id="success-grad" x1="2" y1="2" x2="62" y2="62"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient></defs>
+                            </svg>
+                        </div>
+                        <h3>You're All Set! 🎉</h3>
+                        <p>Our AI interviewer will call you shortly at the number you provided. Get ready for a quick, friendly conversation to build your perfect phone agent.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <div class="logo-icon">
+                            <img src="images/BeMyVoice-Logo-Trans.png" alt="Be My Voice logo" class="logo-img">
+                        </div>
+                        <span class="logo-text">Be My Voice</span>
+                    </a>
+                    <p class="footer-desc">Your personalized AI phone agent, built from a conversation.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Product</h4>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#features">Features</a>
+                    <a href="#use-cases">Use Cases</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@bemyvoice.ai">hello@bemyvoice.ai</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Be My Voice. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
